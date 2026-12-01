@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP-Objektknotentyp ZFLIGHT13",
+    "originalLanguage": "de",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZFLIGHT13",
+  "sapObjectType": "ZFLIGHT13",
+  "rootNode": true
+}

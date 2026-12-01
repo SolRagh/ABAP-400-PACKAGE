@@ -1,0 +1,28 @@
+CLASS zcl_d400_13_01setup DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+     INTERFACES if_oo_adt_classrun.
+    METHODS banane.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS ZCL_D400_13_01SETUP IMPLEMENTATION.
+
+
+  METHOD banane.
+
+  ENDMETHOD.
+
+
+  METHOD if_oo_adt_classrun~main.
+      out->write( 'Demo_1' ).
+
+
+  ENDMETHOD.
+ENDCLASS.
